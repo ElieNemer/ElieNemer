@@ -58,5 +58,5 @@ B2B Product Manager with 10+ years of experience in enterprise telecommunication
 | **Product Management** | Product Strategy & Roadmapping, Stakeholder Alignment, Enterprise Requirements Gathering, SLA & Escalation Management, Pricing & Packaging Configuration, Cross-Functional Execution |
 | **Telecom & Messaging** | SMSC Gateway, SMS Firewall, HLR Lookup Systems, A2P/P2P Messaging, VoIP Switch Management, Inter-Carrier Interconnections, Number/Sender Reputation |
 | **Technical Foundations** | SQL Querying, TCP/IP, DNS, DHCP, Windows & Linux OS Administration, IT Security Fundamentals |
-| **Certification** | [Google IT Support Professional Certificate (Dec 2023)](https://coursera.org) |
+| **Certification** | [Google IT Support Professional Certificate (Dec 2023)] (https://www.coursera.org/account/accomplishments/professional-cert/83HA8W2LLS87) |
 | **Languages** | Arabic (Native), English (Fluent), French (Conversational) |
